@@ -631,10 +631,10 @@ checks a build without writing anything. Pin the version the Tests workflow uses
 
 ```bash
 # The demo: downloaded and built with this checkout
-uvx --from meds_summary_stats==0.0.5 baseline_MEDS_summary_stats demo
+uvx --from meds_summary_stats==0.1.0 baseline_MEDS_summary_stats demo
 # The full release, built from a copy on disk, or summarized from an existing build
-uvx --from meds_summary_stats==0.0.5 baseline_MEDS_summary_stats full --input-dir $RAW_INPUT_DIR
-uvx --from meds_summary_stats==0.0.5 baseline_MEDS_summary_stats full --meds-dir $MEDS_OUTPUT_DIR
+uvx --from meds_summary_stats==0.1.0 baseline_MEDS_summary_stats full --input-dir $RAW_INPUT_DIR
+uvx --from meds_summary_stats==0.1.0 baseline_MEDS_summary_stats full --meds-dir $MEDS_OUTPUT_DIR
 ```
 
 [`tests/regression/full_summary_stats.json`](tests/regression/full_summary_stats.json) is the same

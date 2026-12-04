@@ -8,7 +8,7 @@
       "present": true
     },
     "description_length": {
-      "mean": 104.856,
+      "mean": 104.86,
       "n": 11287,
       "quantiles": {
         "p1": 4.0,
@@ -19,7 +19,7 @@
         "p95": 222.0,
         "p99": 238.0
       },
-      "std": 80.1414
+      "std": 80.14
     },
     "n_codes": 11292,
     "n_data_codes_missing_from_metadata": 0,
@@ -83,7 +83,7 @@
           "n_measurements": 424219,
           "n_subjects": 100,
           "numeric": {
-            "mean": 72.1579,
+            "mean": 72.16,
             "n_finite": 253009,
             "std": 1311.38
           },
@@ -112,9 +112,9 @@
           "n_measurements": 20078,
           "n_subjects": 96,
           "numeric": {
-            "mean": 178.424,
+            "mean": 178.0,
             "n_finite": 14652,
-            "std": 1523.18
+            "std": 1523.0
           },
           "recognized": true
         },
@@ -125,9 +125,9 @@
           "n_measurements": 25890,
           "n_subjects": 100,
           "numeric": {
-            "mean": 3.19263,
+            "mean": 3.2,
             "n_finite": 3255,
-            "std": 204.995
+            "std": 205.0
           },
           "recognized": true
         }
@@ -149,7 +149,7 @@
       "n_vocabularies": 11,
       "n_vocabularies_recognized": 9,
       "parents_per_code": {
-        "mean": 1.10326,
+        "mean": 1.1033,
         "n": 11292,
         "quantiles": {
           "p1": 0.0,
@@ -160,11 +160,11 @@
           "p95": 3.0,
           "p99": 7.0
         },
-        "std": 1.12576
+        "std": 1.1258
       },
       "present": true,
       "vocabularies_per_code": {
-        "mean": 0.762841,
+        "mean": 0.7628,
         "n": 11292,
         "quantiles": {
           "p1": 0.0,
@@ -175,7 +175,7 @@
           "p95": 1.0,
           "p99": 1.0
         },
-        "std": 0.425359
+        "std": 0.4254
       }
     },
     "present": true,
@@ -223,7 +223,7 @@
     "n_unique_codes": 10286,
     "occurrence": {
       "n_measurements": {
-        "mean": 99.7274,
+        "mean": 99.7,
         "n": 10286,
         "quantiles": {
           "p1": 1.0,
@@ -234,10 +234,10 @@
           "p95": 402.0,
           "p99": 2087.75
         },
-        "std": 540.367
+        "std": 540.4
       },
       "n_subjects": {
-        "mean": 8.56164,
+        "mean": 8.56,
         "n": 10286,
         "quantiles": {
           "p1": 1.0,
@@ -248,7 +248,7 @@
           "p95": 51.0,
           "p99": 99.0
         },
-        "std": 18.3051
+        "std": 18.31
       }
     }
   },
@@ -285,7 +285,7 @@
     "n_subjects_with_static": 100,
     "n_unique_codes": 10286,
     "numeric": {
-      "mean": 80.7248,
+      "mean": 80.72,
       "n_finite": 409038,
       "n_infinite": 0,
       "n_nan": 0,
@@ -301,9 +301,9 @@
     }
   },
   "dataset": {
-    "created_at": "2026-11-25T20:36:07.426455+00:00",
+    "created_at": "2026-11-30T16:37:18.798321+00:00",
     "dataset_name": "MIMIC-IV",
-    "dataset_version": "2.2:0.4.1.dev10+g705dae6fd",
+    "dataset_version": "2.2:0.5.0",
     "etl_name": "MEDS_transforms",
     "etl_version": "0.7.3",
     "meds_version": "0.4.1",
@@ -343,7 +343,7 @@
         ]
       },
       "enriched": true,
-      "enriched_at": "2026-11-25T20:36:09Z",
+      "enriched_at": "2026-11-30T16:37:23Z",
       "ontology_source": "rvandewater/sumeds-ontologies@v0.2.0",
       "options": {
         "child_codes": false,
@@ -361,25 +361,25 @@
   },
   "dataset_digest": {
     "by_file": {
-      "data/held_out/0.parquet": "sha256:57942184ded782417142efff222204ce8c51e3e3c4ef8748eb18808d3d36ca95",
-      "data/train/0.parquet": "sha256:067faa9254797f9d8cbd806223cc7c72300e24dcd7c6789f4f2ea659e0c0cbd8",
-      "data/tuning/0.parquet": "sha256:952adc2fb549bc0ca604bbd97148c6f4d031d443c679925c0650f020815e6120",
-      "metadata/codes.parquet": "sha256:c87181d922033a25da245fca66d1a42c07e0622a656bd6e091b1648db99b843c",
-      "metadata/dataset.json": "sha256:2ffe2c78d3e67aae155a2d2e7d10b412039528ffb2ad4feb7876a51c832807db",
-      "metadata/subject_splits.parquet": "sha256:d5408b774b0cfb824ca0a98e1340151cf0ed6f822fcff5e8799f9770ac02d031"
+      "data/held_out/0.parquet": "sha256:21e11ce570ee3af5d4a8b1e5e3f0bd253c83b55267e818d159e31a2298d2e56f",
+      "data/train/0.parquet": "sha256:a058f6c630ed57938db0e55cbe83f01be11b6ba32cba0e7804496699a69662b0",
+      "data/tuning/0.parquet": "sha256:8f7082ed94e36b4d80f1b2a0b8cd018ceb7bda51e025cc06421abb1c96788f65",
+      "metadata/codes.parquet": "sha256:d3acbf322f36d3ba2e656bbab2e80ac8235ecba032e8bdc89bc60aa13d00875a",
+      "metadata/dataset.json": "sha256:91108c59248ca701a42f2c9f49ad0db02159f6c3c7f77901f95d8a9e1097e8fe",
+      "metadata/subject_splits.parquet": "sha256:9394ab20fda99a1a4c05e9cfc4ada99113685c969b5928b6409cc3ad007e9b31"
     },
-    "code_metadata": "sha256:82bbd47e964a84fd47b2e2939603ab1a4aa0f2ff292fc1a588125e25a419d3b6",
-    "combined": "sha256:73340d39cbb16c23cc78700519887cb40d99ee1ca9a74dd3e12674f8d62b9b75",
+    "code_metadata": "sha256:71a79784e18234b15628a0e3f50e5b46709bd08e072dd99b85946525aef69e20",
+    "combined": "sha256:68f768f0109b043b3c7a9c127863d1a30e376225ce518df75b9608f2c1d4ffe5",
     "data": {
-      "digest": "sha256:3a1ee9b8f8fe64132313dfdfa5ea4437cda26a56c63e7ed345f195867d9b13b9",
+      "digest": "sha256:1d37b7213f2e78acee4f2d5d05592728a84aba66367e63a2c5b787ae0e641fae",
       "n_files": 3
     },
-    "dataset_metadata": "sha256:feb5721653d4e7d5b2884acfbbf83a61f5ee95e381a4ab72335c1fe26784e36a",
+    "dataset_metadata": "sha256:72d93481b32e66cb8e1b84c52cb8cc1bf6c67edd9ba3e046ec627efc188df181",
     "method": "files",
     "n_files": 6,
-    "subject_splits": "sha256:a71fb24090a32d9bd7a6340095ebd483b4f13fb37d87f499f17955de538adf6f"
+    "subject_splits": "sha256:d7742d55eecdef2fe3b57c83e63b9b0d8638c0476e5826bee88b573982b9d434"
   },
-  "extracted_at": "2026-11-25T20:36:55.608185",
+  "extracted_at": "2026-12-04T17:09:58.615895",
   "layout": {
     "code_metadata_columns": {
       "code": "String",
@@ -477,67 +477,77 @@
     ],
     "shard_names_digest": "sha256:c174c5889f749f77ea6b42c3a4de7374f846ef20a492a34c6cf75e4aa266709f"
   },
-  "meds_summary_stats_version": "0.0.5",
+  "meds_summary_stats_version": "0.1.0",
   "per_subject": {
+    "age_years": {
+      "mean": 63.0,
+      "n": 100,
+      "quantiles": {
+        "p25": 52.4284,
+        "p50": 63.959,
+        "p75": 72.6512
+      },
+      "std": 16.0
+    },
+    "follow_up_days": {
+      "mean": 600.0,
+      "n": 100,
+      "quantiles": {
+        "p25": 34.126,
+        "p50": 255.694,
+        "p75": 768.802
+      },
+      "std": 840.0
+    },
     "measurements_per_day": {
-      "mean": 184.684,
+      "mean": 180.0,
       "n": 100,
       "quantiles": {
         "p25": 7.45424,
-        "p5": 1.72877,
         "p50": 38.3635,
-        "p75": 133.891,
-        "p95": 733.044
+        "p75": 133.891
       },
-      "std": 331.603
+      "std": 330.0
     },
     "n_events": {
-      "mean": 969.16,
+      "mean": 1000.0,
       "n": 100,
       "quantiles": {
         "p25": 280.25,
-        "p5": 140.0,
         "p50": 513.5,
-        "p75": 1217.75,
-        "p95": 3204.4
+        "p75": 1217.75
       },
-      "std": 1097.06
+      "std": 1100.0
     },
     "n_measurements": {
-      "mean": 10258.0,
+      "mean": 10000.0,
       "n": 100,
       "quantiles": {
         "p25": 2702.25,
-        "p5": 1337.95,
         "p50": 4716.0,
-        "p75": 11311.8,
-        "p95": 38806.5
+        "p75": 11311.8
       },
-      "std": 12213.3
+      "std": 12000.0
     },
     "n_unique_codes": {
-      "mean": 880.65,
+      "mean": 880.0,
       "n": 100,
       "quantiles": {
         "p25": 589.0,
-        "p5": 456.95,
         "p50": 785.0,
-        "p75": 991.25,
-        "p95": 1649.95
+        "p75": 991.25
       },
-      "std": 392.507
+      "std": 390.0
     },
     "span_days": {
-      "mean": 23298.5,
+      "mean": 23300.0,
       "n": 100,
       "quantiles": {
         "p25": 19329.8,
-        "p5": 12667.9,
         "p50": 23693.5,
-        "p75": 27194.0,
-        "p95": 32233.7
+        "p75": 27194.0
       },
-      "std": 5912.35
+      "std": 5900.0
     }
   },
   "splits": {
@@ -556,7 +566,7 @@
     "n_subjects_in_splits_without_data": 0,
     "present": true
   },
-  "stats_schema_version": 2,
+  "stats_schema_version": 3,
   "time": {
     "by_year": {
       "<suppressed>": {

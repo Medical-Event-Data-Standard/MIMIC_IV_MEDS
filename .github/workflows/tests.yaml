@@ -109,7 +109,7 @@ jobs:
         # `etl-regression` policy. When a PR changes the output on purpose, regenerate the
         # baseline in that same PR (see "Summary statistics" in the README):
         #
-        #   uvx --from meds_summary_stats==0.0.5 baseline_MEDS_summary_stats demo
+        #   uvx --from meds_summary_stats==0.1.0 baseline_MEDS_summary_stats demo
         #
         # which builds the demo with this checkout, prints how the statistics moved, and
         # overwrites the baseline. The job below also uploads the new statistics as the
@@ -120,12 +120,12 @@ jobs:
         # across stats_schema_versions, so bumping one without the others fails the job with a
         # precondition error rather than a useful diff. 0.0.5 is the first release with the
         # `etl-regression` policy.
-        uses: Medical-Event-Data-Standard/meds_summary_stats@0.0.5
+        uses: Medical-Event-Data-Standard/meds_summary_stats@0.1.0
         with:
           meds-dir: ${{ env.MEDS_DEMO_OUTPUT_DIR }}/MEDS_cohort
           baseline: tests/regression/demo_summary_stats.json
           policy: etl-regression
-          package-spec: meds_summary_stats==0.0.5
+          package-spec: meds_summary_stats==0.1.0
           # Passed explicitly because the action sends `--fail-on` on every invocation and
           # the CLI flag overrides the policy. Leaving it unset does not defer to the policy,
           # it silently applies the action's own default; `etl-regression` fails on `error`.
