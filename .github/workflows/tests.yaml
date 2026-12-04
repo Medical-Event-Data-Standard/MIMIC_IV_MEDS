@@ -51,6 +51,10 @@ jobs:
         uses: actions/checkout@v4
         with:
           persist-credentials: false
+          # setuptools-scm derives the package version from the release tags, and the build writes it
+          # into the cohort's dataset_version. A shallow clone has no tags, so the version falls back
+          # to 0.1.dev1 and the uploaded summary stats are mislabelled.
+          fetch-depth: 0
 
       - name: Setup package
         uses: ./.github/actions/setup
