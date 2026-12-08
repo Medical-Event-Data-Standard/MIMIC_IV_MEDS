@@ -301,9 +301,9 @@
     }
   },
   "dataset": {
-    "created_at": "2026-12-04T18:17:23.962421+00:00",
+    "created_at": "2026-12-08T20:38:14.528951+00:00",
     "dataset_name": "MIMIC-IV",
-    "dataset_version": "2.2:0.5.1.dev2+g23bebb976",
+    "dataset_version": "2.2:0.5.1",
     "etl_name": "MEDS_transforms",
     "etl_version": "0.7.3",
     "meds_version": "0.4.1",
@@ -343,7 +343,7 @@
         ]
       },
       "enriched": true,
-      "enriched_at": "2026-12-04T18:17:50Z",
+      "enriched_at": "2026-12-08T20:38:44Z",
       "ontology_source": "rvandewater/sumeds-ontologies@v0.2.0",
       "options": {
         "child_codes": false,
@@ -365,7 +365,7 @@
       "data/train/0.parquet": "sha256:067faa9254797f9d8cbd806223cc7c72300e24dcd7c6789f4f2ea659e0c0cbd8",
       "data/tuning/0.parquet": "sha256:952adc2fb549bc0ca604bbd97148c6f4d031d443c679925c0650f020815e6120",
       "metadata/codes.parquet": "sha256:c87181d922033a25da245fca66d1a42c07e0622a656bd6e091b1648db99b843c",
-      "metadata/dataset.json": "sha256:3a5dad74929ac80d616f1da870c25c39ab1b2f6b99ad50f0d804aa76db8e6d26",
+      "metadata/dataset.json": "sha256:e99f17f2e0e04c045237e411c3d78925b40564a2b8e09353dec2e7b31e3e0a05",
       "metadata/subject_splits.parquet": "sha256:d5408b774b0cfb824ca0a98e1340151cf0ed6f822fcff5e8799f9770ac02d031"
     },
     "code_metadata": "sha256:82bbd47e964a84fd47b2e2939603ab1a4aa0f2ff292fc1a588125e25a419d3b6",
@@ -374,12 +374,12 @@
       "digest": "sha256:3a1ee9b8f8fe64132313dfdfa5ea4437cda26a56c63e7ed345f195867d9b13b9",
       "n_files": 3
     },
-    "dataset_metadata": "sha256:6fbc5956368031d9ad38a7bbe31f671363c8898012831d6ca7debea8db711418",
+    "dataset_metadata": "sha256:add6f5a38d1fbfb64a15376596f15631f2ad1b83e6acc0bbffc44f13d7cb7ee6",
     "method": "files",
     "n_files": 6,
     "subject_splits": "sha256:a71fb24090a32d9bd7a6340095ebd483b4f13fb37d87f499f17955de538adf6f"
   },
-  "extracted_at": "2026-12-04T18:19:16.206162",
+  "extracted_at": "2026-12-08T20:40:14.580569",
   "layout": {
     "code_metadata_columns": {
       "code": "String",
